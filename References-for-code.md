@@ -1,1 +1,1 @@
-[text](https://github.com/jlsam/scripts-crypto-nodes/edit/master/README.md#L6-L9)
+[sshd.conf change server fingerprint](https://github.com/jlsam/scripts-crypto-nodes/edit/master/README.md#L6-L9)
