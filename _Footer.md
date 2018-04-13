@@ -1,1 +1,1 @@
-This is just a simple collection of web references (links) to explain some coding solutions in the scripts.
+I hope this will relieve some of the head-banging against the wall to get things working and understanding how they work ;)
