@@ -1,0 +1,1 @@
+This is just a simple collection of web references (links) to explain some coding solutions in the scripts.
