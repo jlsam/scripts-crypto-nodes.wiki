@@ -1,1 +1,1 @@
-I hope this will relieve some of the head-banging against the wall to get things working and understanding how they work ;)
+I hope this will relieve some of the head-banging against the wall to get things going and understanding how they work ;)
