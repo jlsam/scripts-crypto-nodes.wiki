@@ -17,6 +17,4 @@ https://stackoverflow.com/questions/6118948/bash-loop-ping-successful
 https://github.com/phatblinkie/mn_installer/blob/becceae702b345e025911ade7589de38860f827a/mn_installer.sh#L99-L101
 ### [send a block of text to a file using `| tee`](https://github.com/jlsam/scripts-crypto-nodes/blob/c4bab3df647de71cbd7e199e578bb4bece874adf/Setup-Polis-VPS.sh#L120-L142)
 https://stackoverflow.com/questions/418896/how-to-redirect-output-to-a-file-and-stdout
-### [sshd_config edits will change server fingerprint](https://github.com/jlsam/scripts-crypto-nodes/edit/master/README.md#L6-L9) / [also here](https://github.com/jlsam/scripts-crypto-nodes/blob/c4bab3df647de71cbd7e199e578bb4bece874adf/Setup-Polis-VPS.sh#L76-L77)
-https://askubuntu.com/questions/76337/where-is-the-ssh-server-fingerprint-generated-stored<br>
-Some HostKey /path/to/host/key settings are commented out in /etc/ssh/sshd_config, and those were being used before to generate the fingerprint.
+
